@@ -77,8 +77,8 @@ ASC Development is a UK web and marketing studio for home service businesses: pl
 - [About ASC Development](https://www.ascdev.tech/about/): who ASC Development is, who runs it, who it works with and how it works
 
 ## Team
-- Ayush Chavan, CEO and founder
-- Aarav Chavan, CTO
+- Ayush Chavan, founder and owner (ASC Development is his trading name; he is a sole trader)
+- Aarav Chavan, lead developer
 
 ## Service area
 - United Kingdom.
