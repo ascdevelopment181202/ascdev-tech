@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Contact ASC Development: Send an Enquiry</title>
-<meta name="description" content="Send ASC Development an enquiry about a website, SEO or AI visibility for your trade business. The form opens WhatsApp with your details filled in." />
+<title>Contact ASC Development and Opt In to Messages</title>
+<meta name="description" content="Send ASC Development an enquiry and choose whether to opt in to calls, emails and SMS text messages from us. Consent is optional and you can stop at any time." />
 <link rel="canonical" href="https://www.ascdev.tech/contact/" />
 <meta name="robots" content="index,follow" />
 <meta name="theme-color" content="#000000" />
@@ -12,8 +12,8 @@
 <meta property="og:site_name" content="ASC Development" />
 <meta property="og:locale" content="en_GB" />
 <meta property="og:url" content="https://www.ascdev.tech/contact/" />
-<meta property="og:title" content="Contact ASC Development: Send an Enquiry" />
-<meta property="og:description" content="Send ASC Development an enquiry about a website, SEO or AI visibility for your trade business. The form opens WhatsApp with your details filled in." />
+<meta property="og:title" content="Contact ASC Development and Opt In to Messages" />
+<meta property="og:description" content="Send ASC Development an enquiry and choose whether to opt in to calls, emails and SMS text messages from us. Consent is optional and you can stop at any time." />
 <meta property="og:image" content="https://www.ascdev.tech/assets/og/contact.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -29,7 +29,7 @@
   "@id": "https://www.ascdev.tech/contact/#webpage",
   "url": "https://www.ascdev.tech/contact/",
   "name": "Contact ASC Development",
-  "description": "Send ASC Development an enquiry about a website, SEO or AI visibility for your trade business. The form opens WhatsApp with your details filled in.",
+  "description": "Send ASC Development an enquiry and choose whether to opt in to calls, emails and SMS text messages from us. Consent is optional and you can stop at any time.",
   "about": {
     "@id": "https://www.ascdev.tech/#organization"
   },
@@ -93,6 +93,7 @@ textarea.c-field::placeholder { text-transform: uppercase; }
 .c-other { margin-top: 2.5rem; }
 .c-other h2 { margin: 0 0 0.75rem; font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; }
 .c-other p { margin: 0 0 0.75rem; }
+.c-other strong { font-weight: 500; }
 .c-other a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 </style>
@@ -115,8 +116,8 @@ textarea.c-field::placeholder { text-transform: uppercase; }
   <div class="p-hero-in">
     <nav class="p-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Contact</nav>
     <p class="p-eyebrow">Contact</p>
-    <h1>Send us an enquiry</h1>
-    <p class="p-answer">Tell ASC Development what you need: a new website, SEO, AI visibility or all three. Fill in the form and press send. WhatsApp opens with your details filled in, and we reply there.</p>
+    <h1>Contact us and opt in to messages</h1>
+    <p class="p-answer">This is where you give ASC Development your details and choose how we may contact you. Fill in the form, tick the boxes you agree to and press send. Text messages are optional, and you can opt out at any time.</p>
   </div>
 </section>
 
@@ -164,12 +165,25 @@ textarea.c-field::placeholder { text-transform: uppercase; }
 
     <label class="c-agree">
       <input type="checkbox" name="agreement" required />
-      <span>I agree to be contacted about my enquiry and accept the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+      <span>I agree to be contacted by ASC Development about my enquiry by phone and email, and I accept the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> and <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a>. *</span>
+    </label>
+
+    <label class="c-agree">
+      <input type="checkbox" name="smsConsent" id="c-sms" />
+      <span>I agree to receive SMS text messages from ASC Development at the phone number above, such as replies to my enquiry, appointment reminders and updates about our services. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of buying anything. (Optional)</span>
     </label>
 
     <button type="submit" class="c-submit"><span aria-hidden="true">&#8627;</span> Send enquiry</button>
     <p aria-live="polite" class="c-status" id="form-status" hidden></p>
   </form>
+
+  <div class="c-other">
+    <h2>How do messages from us work?</h2>
+    <p><strong>What you are agreeing to.</strong> The first box lets us ring or email you about your enquiry. The second box is separate and optional. Tick it only if you want text messages from ASC Development on the mobile number you give.</p>
+    <p><strong>What we send.</strong> Replies to your enquiry, appointment reminders and updates about our services. Message frequency varies. Message and data rates may apply.</p>
+    <p><strong>How to stop.</strong> Reply STOP to any text and we stop texting you. Reply HELP for help, or ring <a href="tel:+447784071383">07784 071383</a>. You can also ask us to stop calls and emails at any time.</p>
+    <p><strong>Your number.</strong> We do not sell your mobile number or your consent to anyone, and we do not share them with other firms for their marketing. You do not have to agree to texts to work with us.</p>
+  </div>
 
   <div class="c-other">
     <h2>Rather talk?</h2>
@@ -184,6 +198,9 @@ textarea.c-field::placeholder { text-transform: uppercase; }
    Same behaviour as the form on the homepage. No form service or account is involved. */
 (function () {
   var code = document.getElementById("c-code"), flag = document.getElementById("c-flag"), dial = document.getElementById("c-dial")
+  var sms = document.getElementById("c-sms"), form = document.getElementById("contact-form")
+  form.elements.phone.addEventListener("input", function () { form.elements.phone.setCustomValidity("") })
+  sms.addEventListener("change", function () { form.elements.phone.setCustomValidity("") })
   code.addEventListener("change", function () {
     var gb = code.value === "+44"
     flag.hidden = !gb; dial.hidden = gb; dial.textContent = code.value
@@ -191,6 +208,11 @@ textarea.c-field::placeholder { text-transform: uppercase; }
   document.getElementById("contact-form").addEventListener("submit", function (e) {
     e.preventDefault()
     var f = e.currentTarget
+    if (sms.checked && !f.elements.phone.value.trim()) {
+      f.elements.phone.setCustomValidity("Add a mobile number to receive text messages.")
+      f.elements.phone.reportValidity()
+      return
+    }
     var v = function (n) { return ((f.elements[n] && f.elements[n].value) || "").trim() }
     var phone = v("phone") ? (code.value + " " + v("phone")).trim() : ""
     var lines = [
@@ -200,7 +222,9 @@ textarea.c-field::placeholder { text-transform: uppercase; }
       "Email: " + v("email"),
       v("projectType") ? "Needs: " + v("projectType") : "",
       "Location: " + v("location"),
-      v("message") ? "About the business: " + v("message") : ""
+      v("message") ? "About the business: " + v("message") : "",
+      "Agreed to contact by phone and email: yes",
+      "Agreed to SMS text messages: " + (sms.checked ? "yes" : "no")
     ].filter(Boolean)
     var url = "https://wa.me/447784071383?text=" + encodeURIComponent(lines.join("\n"))
     window.open(url, "_blank", "noopener")
