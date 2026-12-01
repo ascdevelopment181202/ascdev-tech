@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thank You | ASC Development</title>
+<meta name="description" content="Thank you for contacting ASC Development. This page confirms what you opted in to and how to stop messages." />
+<link rel="canonical" href="https://www.ascdev.tech/contact/thank-you/" />
+<meta name="robots" content="noindex,follow" />
+<meta name="theme-color" content="#000000" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ASC Development" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:url" content="https://www.ascdev.tech/contact/thank-you/" />
+<meta property="og:title" content="Thank You | ASC Development" />
+<meta property="og:description" content="Thank you for contacting ASC Development. This page confirms what you opted in to and how to stop messages." />
+<meta property="og:image" content="https://www.ascdev.tech/assets/og/contact.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/css/page.css" />
+<style>
+.c-wrap { max-width: var(--wrap); margin-inline: auto; padding: 2.5rem 1rem 4rem; }
+@media (min-width: 768px) { .c-wrap { padding: 4rem 0 5.5rem; } }
+.c-card { background: var(--white); padding: 1.5rem 1.25rem; margin-bottom: 2rem; }
+@media (min-width: 768px) { .c-card { padding: 2.5rem; } }
+.c-card h2, .c-wrap h2 { margin: 0 0 0.75rem; font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; }
+.c-wrap p { margin: 0 0 0.75rem; }
+.c-wrap ul { margin: 0 0 0.75rem; padding-left: 1.25rem; }
+.c-wrap li { margin-bottom: 0.4rem; }
+.c-wrap a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.c-wrap .p-btn { display: inline-block; margin-top: 0.5rem; background: var(--black); color: var(--white); border-color: var(--black); }
+</style>
+</head>
+<body>
+
+<header class="p-hdr">
+  <a class="p-logo" href="/" aria-label="ASC Development home"><strong>ASC</strong><i>.</i>dev</a>
+  <nav class="p-nav" aria-label="Primary">
+    <a href="/#sectors">Who we work with</a>
+    <a href="/#included">What you get</a>
+    <a href="/#process">Process</a>
+    <a href="/guides/">Guides</a>
+  </nav>
+  <a class="p-book" href="https://calendar.app.google/pe51YxujVH79eFK3A" target="_blank" rel="noopener noreferrer">Book a call</a>
+</header>
+
+<main>
+<section class="p-hero">
+  <div class="p-hero-in">
+    <nav class="p-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/contact/">Contact</a> / Thank you</nav>
+    <p class="p-eyebrow">Contact</p>
+    <h1 id="ty-h1">Thank you</h1>
+    <p class="p-answer" id="ty-lead">Thank you for contacting ASC Development. Your details are ready to send to us on WhatsApp.</p>
+  </div>
+</section>
+
+<div class="c-wrap">
+  <div class="c-card">
+    <h2>One last step</h2>
+    <p>WhatsApp should have opened with your message filled in. Press send there, and we will get back to you. Your details and choices reach us only when you send that message.</p>
+    <p id="ty-wa" hidden><a class="p-btn" id="ty-wa-link" href="/contact/" target="_blank" rel="noopener">Open WhatsApp with your details</a></p>
+    <p id="ty-back">If WhatsApp did not open, go back to the <a href="/contact/">contact form</a> and press send again.</p>
+  </div>
+
+  <div class="c-card">
+    <h2>What you chose</h2>
+    <ul id="ty-list">
+      <li>We may ring or email you about your enquiry.</li>
+      <li id="ty-none">You get SMS text messages from ASC Development only if you ticked a text message box on the form.</li>
+    </ul>
+    <p>Message frequency varies. Message and data rates may apply. Reply STOP to any text to opt out, or HELP for help. You can also ring <a href="tel:+447784071383">07784 071383</a> and ask us to stop.</p>
+    <p>Text messaging opt-in data and consent are not shared with any third parties. See our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/terms-of-use/">Terms of Use</a>.</p>
+  </div>
+
+  <h2>Rather talk?</h2>
+  <p><a href="https://calendar.app.google/pe51YxujVH79eFK3A" target="_blank" rel="noopener noreferrer">Book a call</a> at a time that suits you, or go back to the <a href="/">home page</a>.</p>
+</div>
+</main>
+
+<script>
+/* Shows what was ticked on the contact form. Read from this browser tab only; nothing is sent anywhere. */
+(function () {
+  var d = null
+  try { d = JSON.parse(sessionStorage.getItem("asc-optin") || "null") } catch (err) {}
+  if (!d) return
+  var list = document.getElementById("ty-list"), none = document.getElementById("ty-none")
+  var add = function (t) { var li = document.createElement("li"); li.textContent = t; list.appendChild(li) }
+  if (d.sms || d.mkt) {
+    document.getElementById("ty-h1").textContent = "Thank you for opting in"
+    document.getElementById("ty-lead").textContent = "Thank you for opting in to messages from ASC Development. Your details and choices are ready to send to us on WhatsApp."
+    none.remove()
+    if (d.sms) add("You agreed to SMS text messages from ASC Development about your enquiry, such as replies, missed-call follow-ups and appointment reminders.")
+    if (d.mkt) add("You agreed to marketing SMS text messages from ASC Development, such as offers and news about our services.")
+    if (!d.sms) add("You did not agree to texts about your enquiry.")
+    if (!d.mkt) add("You did not agree to marketing texts.")
+  } else {
+    none.textContent = "You did not agree to SMS text messages, so we will not text you."
+  }
+  if (d.wa && d.wa.indexOf("https://wa.me/447784071383?") === 0) {
+    document.getElementById("ty-wa-link").href = d.wa
+    document.getElementById("ty-wa").hidden = false
+    document.getElementById("ty-back").hidden = true
+  }
+})()
+</script>
+
+<footer class="p-ftr">
+  <div class="p-ftr-in">
+    <span>© 2026 ASC Development. Websites and AI-visibility for UK home services.</span>
+    <span><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/privacy-policy/">Privacy</a> · <a href="/terms-of-use/">Terms</a> · <a href="tel:+447784071383">07784 071383</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
