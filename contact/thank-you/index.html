@@ -54,14 +54,14 @@
     <nav class="p-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/contact/">Contact</a> / Thank you</nav>
     <p class="p-eyebrow">Contact</p>
     <h1 id="ty-h1">Thank you</h1>
-    <p class="p-answer" id="ty-lead">Thank you for contacting ASC Development. Your details are ready to send to us on WhatsApp.</p>
+    <p class="p-answer" id="ty-lead">Thank you for contacting ASC Development.</p>
   </div>
 </section>
 
 <div class="c-wrap">
   <div class="c-card">
-    <h2>One last step</h2>
-    <p>WhatsApp should have opened with your message filled in. Press send there, and we will get back to you. Your details and choices reach us only when you send that message.</p>
+    <h2 id="ty-step">One last step</h2>
+    <p id="ty-step-p">WhatsApp should have opened with your message filled in. Press send there, and we will get back to you. Your details and choices reach us only when you send that message.</p>
     <p id="ty-wa" hidden><a class="p-btn" id="ty-wa-link" href="/contact/" target="_blank" rel="noopener">Open WhatsApp with your details</a></p>
     <p id="ty-back">If WhatsApp did not open, go back to the <a href="/contact/">contact form</a> and press send again.</p>
   </div>
@@ -82,16 +82,21 @@
 </main>
 
 <script>
-/* Shows what was ticked on the contact form. Read from this browser tab only; nothing is sent anywhere. */
+/* Shows what was ticked on the contact form, read from this browser tab. */
 (function () {
   var d = null
   try { d = JSON.parse(sessionStorage.getItem("asc-optin") || "null") } catch (err) {}
   if (!d) return
+  if (d.saved) {
+    document.getElementById("ty-step").textContent = "We have your enquiry"
+    document.getElementById("ty-step-p").textContent = "Your details and the choices below are saved with today's date and time. We will get back to you soon, usually the same working day."
+    document.getElementById("ty-back").hidden = true
+  }
   var list = document.getElementById("ty-list"), none = document.getElementById("ty-none")
   var add = function (t) { var li = document.createElement("li"); li.textContent = t; list.appendChild(li) }
   if (d.sms || d.mkt) {
     document.getElementById("ty-h1").textContent = "Thank you for opting in"
-    document.getElementById("ty-lead").textContent = "Thank you for opting in to messages from ASC Development. Your details and choices are ready to send to us on WhatsApp."
+    document.getElementById("ty-lead").textContent = "Thank you for opting in to messages from ASC Development. " + (d.saved ? "We have saved your details and choices." : "Your details and choices are ready to send to us on WhatsApp.")
     none.remove()
     if (d.sms) add("You agreed to SMS text messages from ASC Development about your enquiry, such as replies, missed-call follow-ups and appointment reminders.")
     if (d.mkt) add("You agreed to marketing SMS text messages from ASC Development, such as offers and news about our services.")
