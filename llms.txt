@@ -1,15 +1,21 @@
 # ASC Development
 
-> ASC Development builds fast, conversion-focused websites and lead systems for UK home service businesses, and makes them visible in Google search and in AI assistants such as ChatGPT, Claude, Gemini and Perplexity.
+> ASC Development builds lead generation and backend systems for UK home service businesses. Lead generation: websites, local SEO and visibility in Google and in AI assistants such as ChatGPT, Claude, Gemini and Perplexity. Backend systems: enquiry capture, missed-call text-back, CRM and pipeline set-up, automated follow-up and custom software.
 
-ASC Development is a UK web and marketing studio for home service businesses: plumbers, heating engineers, electricians, roofers, builders, landscapers, cleaners, pest control, locksmiths and home improvement trades. The focus is getting the business found and winning more work, not design for its own sake.
+ASC Development is a UK lead generation and backend systems company for home service businesses: plumbers, heating engineers, electricians, roofers, builders, landscapers, cleaners, pest control, locksmiths and home improvement trades. The focus is bringing in more of the right enquiries and making sure each one is captured, tracked and followed up.
 
 ## What ASC Development does
+Lead generation:
 - Builds fast, mobile-first websites designed to convert visitors into enquiries.
-- Sets up lead systems: missed-call text-back and enquiry capture so no lead is lost.
 - Manages local SEO and Google Business Profiles so clients rank for "near me" searches.
 - Does Generative Engine Optimisation (GEO / AI-visibility): structuring a client's website and data so AI assistants recommend them when people ask for a tradesperson in their area.
 - Runs automated review generation to grow a client's Google rating.
+
+Backend systems:
+- Enquiry capture and missed-call text-back, so an enquiry gets a reply when the phone goes unanswered.
+- CRM and pipeline set-up: one place where every enquiry, quote and job stage is tracked.
+- Automations and follow-up: follow-up messages, review requests, bookings and reminders.
+- Custom software: back-office tools and integrations built for one business.
 
 ## Who ASC works with (home services)
 - Plumbing and heating: plumbers, heating and gas engineers, boiler installers, bathroom fitters
@@ -44,7 +50,7 @@ ASC Development is a UK web and marketing studio for home service businesses: pl
 - Guarantee: "Get leads, or you don't pay."
 
 ## Key pages
-- [Home](https://www.ascdev.tech/): what ASC does, who for, the monthly plan and the process
+- [Home](https://www.ascdev.tech/): lead generation and backend systems for UK home service businesses, who for, the monthly plan and the process
 - [Guides](https://www.ascdev.tech/guides/): index of every guide and trade page
 - [Websites for tradespeople](https://www.ascdev.tech/websites-for-tradespeople/): what a trades website needs, how it gets a firm found on Google and recommended by AI assistants, and how ASC builds one in about ten days
 - [SEO for plumbers](https://www.ascdev.tech/seo-for-plumbers/): how plumbing and heating firms get found on Google, Maps and AI assistants
@@ -56,10 +62,12 @@ ASC Development is a UK web and marketing studio for home service businesses: pl
 - [Websites for landscapers](https://www.ascdev.tech/websites-for-landscapers/): what a landscaping website needs to sell visual, seasonal work such as patios, driveways and garden makeovers, and how ASC builds one
 - [Websites for cleaning companies](https://www.ascdev.tech/websites-for-cleaning-companies/): what a cleaning firm's website needs to win regular house cleans, one-off jobs such as end of tenancy cleans, and office contracts, and how ASC builds one
 - [Websites for locksmiths](https://www.ascdev.tech/websites-for-locksmiths/): what a locksmith's website needs to win lockout calls and planned lock work, how to show who you are and how you charge, and how ASC builds one
+- [Websites for pest control](https://www.ascdev.tech/websites-for-pest-control/): what a pest control firm's website needs to win household call-outs and business contracts, how to show training and insurance, how the site changes with the seasons, and how ASC builds one
 - [SEO for electricians](https://www.ascdev.tech/seo-for-electricians/): how electricians get found on Google, Google Maps and AI assistants for domestic, landlord and commercial work
 - [SEO for roofers](https://www.ascdev.tech/seo-for-roofers/): how roofing firms get found on Google, Google Maps and AI assistants for repairs, re-roofs and flat roofing
 - [SEO for builders](https://www.ascdev.tech/seo-for-builders/): how building firms get found on Google, Google Maps and AI assistants for extensions, loft conversions and renovations
 - [SEO for landscapers](https://www.ascdev.tech/seo-for-landscapers/): how landscaping firms get found on Google, Google Maps and AI assistants for patios, driveways, fencing and garden makeovers
+- [SEO for heating engineers](https://www.ascdev.tech/seo-for-heating-engineers/): how heating and gas engineers get found on Google, Google Maps and AI assistants for boiler repairs, new boilers, servicing and heat pumps, with the register, category and schema points that are particular to heating firms
 - [Local SEO for trades](https://www.ascdev.tech/local-seo-for-trades/): what local search work is for a UK trade firm that travels to its customers, how Google says it picks local results, the rules on service areas and area pages, and what ASC does each month
 - [AI search visibility for trades](https://www.ascdev.tech/ai-search-visibility-for-trades/): what AI search visibility (GEO) is, how AI assistants choose which local trades to name, and what ASC does about it
 - [What should a tradesperson's website include?](https://www.ascdev.tech/guides/what-should-a-tradesperson-website-include/): a checklist of the twelve things a trades website needs, what to leave out and a quick test to run on your own site
@@ -73,15 +81,13 @@ ASC Development is a UK web and marketing studio for home service businesses: pl
 - [The state of UK electrician websites 2026](https://www.ascdev.tech/guides/state-of-uk-electrician-websites-2026/): a data study by ASC Development of 70 UK electrical firm homepages, covering https, mobile viewport, LocalBusiness schema, tap to call links, reviews and page weight, with a table comparing electricians and plumbers
 - [The state of UK roofer websites 2026](https://www.ascdev.tech/guides/state-of-uk-roofer-websites-2026/): a data study by ASC Development of 53 UK roofing firm homepages, covering https, mobile viewport, LocalBusiness schema, tap to call links, reviews and page weight, with a table comparing roofers, plumbers and electricians
 - [The state of UK builder websites 2026](https://www.ascdev.tech/guides/state-of-uk-builder-websites-2026/): a data study by ASC Development of 48 UK building firm homepages, covering https, mobile viewport, LocalBusiness schema, tap to call links, review figures and page weight, with a table comparing builders, roofers, plumbers and electricians.
+- [The state of UK heating engineer websites 2026](https://www.ascdev.tech/guides/state-of-uk-heating-engineer-websites-2026/): ASC Development's count of 88 UK heating engineer homepages checked for https, a mobile viewport tag, tap to call, LocalBusiness schema, review figures and page weight, set beside four other trades, with the 48 firms also in the plumber study shown separately
 - [How long does local SEO take for a tradesperson?](https://www.ascdev.tech/guides/how-long-does-local-seo-take/): what can change in weeks and what takes months in local SEO for a UK trade business, what Google says about timing, what slows it down and how to tell it is working
 - [Google Business Profile checklist for trades](https://www.ascdev.tech/guides/google-business-profile-checklist-for-trades/): a 20 point checklist for a UK trade business's Google Business Profile in five groups (set-up, service areas, categories and services, photos and reviews, upkeep), each check tied to Google's own help pages
 - [Trade accreditations and registers UK](https://www.ascdev.tech/guides/trade-accreditations-and-registers-uk/): a reference table of 23 public registers a customer can use to check a UK tradesperson, grouped by trade, with what each body says about itself and a link to its search
 - [Do tradespeople need a website?](https://www.ascdev.tech/guides/do-tradespeople-need-a-website/): when a UK trade business does and does not need its own website, what Google says a Business Profile requires, what AI assistants need to read, and ASC Development's count of 340 directory listings of which 26 gave no website
-- [About ASC Development](https://www.ascdev.tech/about/): who ASC Development is, who runs it, who it works with and how it works
-
-## Team
-- Ayush Chavan, founder and owner (ASC Development is his trading name; he is a sole trader)
-- Aarav Chavan, lead developer
+- [What is generative engine optimisation?](https://www.ascdev.tech/guides/what-is-generative-engine-optimisation/): what generative engine optimisation (GEO) is, the 2023 research paper the name comes from and its results, what Google says about GEO and SEO, what a business can skip, and six jobs for a UK trade firm
+- [About ASC Development](https://www.ascdev.tech/about/): who ASC Development is, what lead generation and backend systems cover, who it works with and how it works
 
 ## Service area
 - United Kingdom.
