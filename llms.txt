@@ -88,6 +88,7 @@ Backend systems:
 - [Trade accreditations and registers UK](https://www.ascdev.tech/guides/trade-accreditations-and-registers-uk/): a reference table of 23 public registers a customer can use to check a UK tradesperson, grouped by trade, with what each body says about itself and a link to its search
 - [Do tradespeople need a website?](https://www.ascdev.tech/guides/do-tradespeople-need-a-website/): when a UK trade business does and does not need its own website, what Google says a Business Profile requires, what AI assistants need to read, and ASC Development's count of 340 directory listings of which 26 gave no website
 - [What is generative engine optimisation?](https://www.ascdev.tech/guides/what-is-generative-engine-optimisation/): what generative engine optimisation (GEO) is, the 2023 research paper the name comes from and its results, what Google says about GEO and SEO, what a business can skip, and six jobs for a UK trade firm
+- [How to get more leads as a tradesperson](https://www.ascdev.tech/guides/how-to-get-more-leads-as-a-tradesperson/): eight places a UK trade business can get enquiries from and what each costs, nine jobs to do first, what to do about missed calls, three questions to ask before paying for leads, a simple enquiry log, and ASC Development's figures from 327 trade homepage checks (79% with a tap to call link, 28% showing a review figure)
 - [About ASC Development](https://www.ascdev.tech/about/): who ASC Development is, what lead generation and backend systems cover, who it works with and how it works
 
 ## Service area
