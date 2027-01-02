@@ -584,6 +584,54 @@ body {
 .cta .roll > span + span { color: var(--black); }
 .cta .mk { background: var(--white); }
 
+/* Client logos — a moving rail along the foot of the hero */
+.clients { order: 6; margin-top: 2rem; min-width: 0; border-top: 1px dashed var(--border-on-inverse-subtle); }
+.clients-label { padding: 1.25rem 1rem 0; text-align: center; font-size: 0.875rem; line-height: 1.35; color: var(--white); }
+.clients-rail { overflow: hidden; padding-block: 1.25rem 0.5rem;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.clients-track { display: flex; align-items: center; width: max-content; margin: 0; padding: 0; list-style: none;
+  animation: seen-scroll 70s linear infinite; }
+.clients-rail:hover .clients-track { animation-play-state: paused; }
+.clients-track li { position: relative; flex: none; margin-inline: 1.5rem; }
+.clients-track img { display: block; width: auto; max-width: none; height: calc(var(--h) * 0.85); opacity: 0.85;
+  transition: opacity var(--duration-normal) var(--ease-entrance); }
+/* Hover swaps the white mark for the business's own colours, on the ground
+   its logo was drawn for where it needs one. */
+.clients-track li::before { content: ""; position: absolute; inset: -0.5rem -0.875rem; border-radius: 0.25rem; background: var(--plate, transparent);
+  opacity: 0; transition: opacity var(--duration-normal) var(--ease-entrance); }
+.clients-track img { position: relative; }
+.clients-track .client-colour { position: absolute; left: 0; top: 0; opacity: 0; }
+@media (hover: hover) {
+  .clients-track li:hover img { opacity: 0; }
+  .clients-track li:hover::before, .clients-track li:hover .client-colour { opacity: 1; }
+}
+@media (min-width: 768px) { .clients { grid-column: span 2 / span 2; grid-row-start: 6; } }
+@media (min-width: 1024px) {
+  .clients { --rail: 6.5rem; position: absolute; inset-inline: 0; bottom: 0; z-index: 10; display: flex; align-items: center;
+    height: var(--rail); margin: 0; }
+  .clients-label { flex: none; width: 12rem; padding: 0 1.5rem; text-align: left; }
+  .clients-rail { display: flex; align-items: center; align-self: stretch; flex: 1 1 0%; min-width: 0; padding-block: 0; }
+  .clients-track { flex: none; }
+  .clients-track li { margin-inline: 2.25rem; }
+  .clients-track img { height: var(--h); }
+  /* Lift the two closing beats clear of the rail, and widen the intro so it
+     still clears the buttons on a short laptop screen. */
+  .hero-links, .hero-tagline { bottom: 8rem; }
+  .hero-intro { max-width: 30rem; }
+}
+@media (min-width: 1440px) { .clients-label { width: 13rem; padding-left: 2rem; } }
+@media (min-width: 1024px) and (max-height: 700px) {
+  .clients { --rail: 4.75rem; }
+  .clients-track img { height: calc(var(--h) * 0.8); }
+  .hero-links, .hero-tagline { bottom: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .clients-track { animation: none; }
+  .clients-track [data-dup] { display: none; }
+  .clients-rail { overflow-x: auto; }
+}
+
 /* ==========================================================================
    2 — ABOUT
    ========================================================================== */
@@ -1231,6 +1279,45 @@ select.field { appearance: none; -webkit-appearance: none; }
           </a></li>
         </ul>
       </div>
+    </div>
+  </div>
+  <!-- Client logos. One row, always moving, along the foot of the hero. Two
+       identical halves so the -50% loop never shows a seam. -->
+  <div class="clients">
+    <p class="clients-label" id="clients-label">Businesses we&rsquo;ve worked with</p>
+    <div class="clients-rail">
+      <ul class="clients-track" aria-labelledby="clients-label">
+      <li style="--h:2.056rem"><img src="assets/clients/refresh-revive.webp" alt="Refresh Revive" width="378" height="66" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/refresh-revive-colour.webp" alt="" width="378" height="66" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:2.852rem;--plate:#000"><img src="assets/clients/surface-magic-repairs.webp" alt="Surface Magic Repairs" width="271" height="91" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/surface-magic-repairs-colour.webp" alt="" width="271" height="91" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:3.403rem;--plate:#f7f6f2"><img src="assets/clients/code-scaffold-design.webp" alt="Code Scaffold Design and Temporary Works" width="228" height="109" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/code-scaffold-design-colour.webp" alt="" width="228" height="109" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:2.592rem;--plate:#f5f1ea"><img src="assets/clients/family-first-canine.webp" alt="Family First Canine" width="256" height="71" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/family-first-canine-colour.webp" alt="" width="256" height="71" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:3.972rem;--plate:#fff"><img src="assets/clients/all-property-services.webp" alt="All Property Services" width="195" height="127" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/all-property-services-colour.webp" alt="" width="195" height="127" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:2.589rem;--plate:#fff"><img src="assets/clients/pic-driveways.webp" alt="P.I.C Driveways" width="300" height="83" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/pic-driveways-colour.webp" alt="" width="300" height="83" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:1.594rem;--plate:#01161e"><img src="assets/clients/tartan-scarf-co.webp" alt="Tartan Scarf Co." width="486" height="51" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/tartan-scarf-co-colour.webp" alt="" width="486" height="51" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:4.000rem;--plate:#f4f1e6"><img src="assets/clients/3r-clinic.webp" alt="The 3R Clinic" width="95" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/3r-clinic-colour.webp" alt="" width="95" height="128" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:3.722rem;--plate:#fff"><img src="assets/clients/jc-solutions.webp" alt="JC Solutions" width="208" height="119" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/jc-solutions-colour.webp" alt="" width="208" height="119" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:1.812rem"><img src="assets/clients/joel-coaching.webp" alt="Joel Coaching" width="428" height="58" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/joel-coaching-colour.webp" alt="" width="428" height="58" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:4.000rem;--plate:#fff"><img src="assets/clients/eddi-construction.webp" alt="EDDI Construction" width="150" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/eddi-construction-colour.webp" alt="" width="150" height="128" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:2.560rem;--plate:#2c3b22"><img src="assets/clients/sceal-strategy.webp" alt="Scéal Strategy" width="303" height="82" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/sceal-strategy-colour.webp" alt="" width="303" height="82" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:4.000rem;--plate:#fbd005"><img src="assets/clients/human-prescription.webp" alt="Human Prescription" width="131" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/human-prescription-colour.webp" alt="" width="131" height="128" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:1.814rem"><img src="assets/clients/futbolplus.webp" alt="FutbolPlus" width="427" height="58" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/futbolplus-colour.webp" alt="" width="427" height="58" decoding="async" fetchpriority="low" /></li>
+      <li style="--h:4.000rem"><img src="assets/clients/united-2-plumb.webp" alt="United 2 Plumb" width="175" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/united-2-plumb-colour.webp" alt="" width="175" height="128" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:2.056rem"><img src="assets/clients/refresh-revive.webp" alt="" width="378" height="66" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/refresh-revive-colour.webp" alt="" width="378" height="66" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:2.852rem;--plate:#000"><img src="assets/clients/surface-magic-repairs.webp" alt="" width="271" height="91" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/surface-magic-repairs-colour.webp" alt="" width="271" height="91" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:3.403rem;--plate:#f7f6f2"><img src="assets/clients/code-scaffold-design.webp" alt="" width="228" height="109" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/code-scaffold-design-colour.webp" alt="" width="228" height="109" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:2.592rem;--plate:#f5f1ea"><img src="assets/clients/family-first-canine.webp" alt="" width="256" height="71" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/family-first-canine-colour.webp" alt="" width="256" height="71" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:3.972rem;--plate:#fff"><img src="assets/clients/all-property-services.webp" alt="" width="195" height="127" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/all-property-services-colour.webp" alt="" width="195" height="127" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:2.589rem;--plate:#fff"><img src="assets/clients/pic-driveways.webp" alt="" width="300" height="83" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/pic-driveways-colour.webp" alt="" width="300" height="83" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:1.594rem;--plate:#01161e"><img src="assets/clients/tartan-scarf-co.webp" alt="" width="486" height="51" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/tartan-scarf-co-colour.webp" alt="" width="486" height="51" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:4.000rem;--plate:#f4f1e6"><img src="assets/clients/3r-clinic.webp" alt="" width="95" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/3r-clinic-colour.webp" alt="" width="95" height="128" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:3.722rem;--plate:#fff"><img src="assets/clients/jc-solutions.webp" alt="" width="208" height="119" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/jc-solutions-colour.webp" alt="" width="208" height="119" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:1.812rem"><img src="assets/clients/joel-coaching.webp" alt="" width="428" height="58" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/joel-coaching-colour.webp" alt="" width="428" height="58" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:4.000rem;--plate:#fff"><img src="assets/clients/eddi-construction.webp" alt="" width="150" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/eddi-construction-colour.webp" alt="" width="150" height="128" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:2.560rem;--plate:#2c3b22"><img src="assets/clients/sceal-strategy.webp" alt="" width="303" height="82" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/sceal-strategy-colour.webp" alt="" width="303" height="82" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:4.000rem;--plate:#fbd005"><img src="assets/clients/human-prescription.webp" alt="" width="131" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/human-prescription-colour.webp" alt="" width="131" height="128" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:1.814rem"><img src="assets/clients/futbolplus.webp" alt="" width="427" height="58" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/futbolplus-colour.webp" alt="" width="427" height="58" decoding="async" fetchpriority="low" /></li>
+      <li aria-hidden="true" data-dup style="--h:4.000rem"><img src="assets/clients/united-2-plumb.webp" alt="" width="175" height="128" decoding="async" fetchpriority="low" /><img class="client-colour" src="assets/clients/united-2-plumb-colour.webp" alt="" width="175" height="128" decoding="async" fetchpriority="low" /></li>
+      </ul>
     </div>
   </div>
 </section>
