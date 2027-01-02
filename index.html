@@ -930,6 +930,8 @@ select.field { appearance: none; -webkit-appearance: none; }
 @media (min-width: 1280px) { .result-stats b { font-size: 2rem; } }
 .result-link { display: inline-block; margin-top: 2rem; padding: 1rem 1.75rem; border: 1px dashed var(--border-on-inverse); font-size: 0.875rem; text-transform: uppercase; transition: background-color var(--duration-normal), color var(--duration-normal); }
 .result-link:hover { background: var(--white); color: var(--black); }
+/* It follows the hero directly, so it carries its own space above. */
+@media (max-width: 1023px) { .result { padding-top: 5rem; } }
 
 /* ==========================================================================
    Seen on — logo rail
@@ -1118,9 +1120,9 @@ select.field { appearance: none; -webkit-appearance: none; }
 
   <nav class="hdr-nav" aria-label="Primary">
     <ul>
-      <li><a class="nav-link" href="#seen" data-hover-root><span class="roll" data-roll><span>Visibility</span><span aria-hidden="true">Visibility</span></span></a></li>
       <li><a class="nav-link" href="#results" data-hover-root><span class="roll" data-roll><span>Results</span><span aria-hidden="true">Results</span></span></a></li>
       <li><a class="nav-link" href="#about" data-hover-root><span class="roll" data-roll><span>Services</span><span aria-hidden="true">Services</span></span></a></li>
+      <li><a class="nav-link" href="#seen" data-hover-root><span class="roll" data-roll><span>Visibility</span><span aria-hidden="true">Visibility</span></span></a></li>
       <li><a class="nav-link" href="#process" data-hover-root><span class="roll" data-roll><span>Process</span><span aria-hidden="true">Process</span></span></a></li>
       <li><a class="nav-link" href="#contact" data-hover-root><span class="roll" data-roll><span>Contact</span><span aria-hidden="true">Contact</span></span></a></li>
     </ul>
@@ -1135,9 +1137,9 @@ select.field { appearance: none; -webkit-appearance: none; }
   <div id="site-menu" class="menu" hidden>
     <div>
       <ul>
-        <li><a class="arrow-row" href="#seen" data-arrow-link data-glyph="dark">Visibility</a></li>
         <li><a class="arrow-row" href="#results" data-arrow-link data-glyph="dark">Results</a></li>
         <li><a class="arrow-row" href="#about" data-arrow-link data-glyph="dark">Services</a></li>
+        <li><a class="arrow-row" href="#seen" data-arrow-link data-glyph="dark">Visibility</a></li>
         <li><a class="arrow-row" href="#process" data-arrow-link data-glyph="dark">Process</a></li>
         <li><a class="arrow-row" href="#contact" data-arrow-link data-glyph="dark">Contact</a></li>
       </ul>
@@ -1267,6 +1269,30 @@ select.field { appearance: none; -webkit-appearance: none; }
 </div></div>
 
 <!-- ======================================================================
+     3a: CLIENT RESULT. The video testimonial and the numbers behind it.
+     ====================================================================== -->
+<div data-flow><div>
+<section class="result" id="results" aria-labelledby="result-title" data-ground="dark" data-header-theme="dark">
+  <div class="result-in">
+    <div>
+      <video controls preload="none" playsinline width="1280" height="720" poster="/assets/case-studies/family-first-canine/scott-blair-testimonial.jpg" src="/assets/case-studies/family-first-canine/scott-blair-testimonial.mp4"></video>
+      <p class="result-by">Scott Blair, Family First Canine, Edinburgh</p>
+    </div>
+    <div>
+      <p class="eyebrow">Client result</p>
+      <h2 id="result-title">From nothing to second on ChatGPT in 6 months, against trainers with 5 to 10+ years in business</h2>
+      <ul class="result-stats">
+        <li><b>2nd</b>on ChatGPT for "best dog trainers in Edinburgh"</li>
+        <li><b>12 to 34</b>Google reviews since August</li>
+        <li><b>8th</b>for "dog training Edinburgh" on Google Maps, from outside the top 20</li>
+      </ul>
+      <a class="result-link" href="/case-studies/family-first-canine/">Read the case study</a>
+    </div>
+  </div>
+</section>
+</div></div>
+
+<!-- ======================================================================
      2 — WHAT WE DO. Text only: lead generation, then backend systems.
      ====================================================================== -->
 <div data-flow><div>
@@ -1327,30 +1353,6 @@ select.field { appearance: none; -webkit-appearance: none; }
       <li class="seen-logo" aria-hidden="true" data-dup><svg class="seen-mark" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"></path></svg><span>Grok</span></li>
       <li class="seen-logo" aria-hidden="true" data-dup><svg class="seen-mark" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4.842.005a.966.966 0 01.604.142l2.62 1.813c.369.256.492.352.637.496.471.47.752 1.09.797 1.765l.008.847.003 1.441.004 13.002.144-.094 7.015-4.353.015.003.029.01c-.398-.17-.893-.339-1.655-.566l-.484-.146c-.584-.18-.71-.238-.921-.38a2.009 2.009 0 01-.37-.312 2.172 2.172 0 01-.41-.592L11.32 9.063c-.166-.444-.166-.49-.156-.63a.92.92 0 01.806-.864l.094-.01c.044-.005.22.023.29.044l.052.021c.06.026.16.075.313.154l3.63 1.908a6.626 6.626 0 013.292 4.531c.194.99.159 2.037-.102 3.012-.216.805-.639 1.694-1.054 2.213l-.08.099-.047.05c-.01.01-.013.01-.01.002l.043-.074-.072.114c-.011.031-.233.28-.38.425l-.17.161c-.22.202-.431.36-.832.62L13.544 23c-.941.6-1.86.912-2.913.992-.23.018-.854.008-1.074-.017a6.31 6.31 0 01-1.658-.412c-1.854-.738-3.223-2.288-3.705-4.195a8.077 8.077 0 01-.121-.57l-.046-.325a1.123 1.123 0 01-.014-.168l-.006-.029L4 11.617 4.01.866a.981.981 0 01.007-.111.943.943 0 01.825-.75z"></path></svg><span>Bing</span></li>
     </ul>
-  </div>
-</section>
-</div></div>
-
-<!-- ======================================================================
-     3a: CLIENT RESULT. The video testimonial and the numbers behind it.
-     ====================================================================== -->
-<div data-flow><div>
-<section class="result" id="results" aria-labelledby="result-title" data-ground="dark" data-header-theme="dark">
-  <div class="result-in">
-    <div>
-      <video controls preload="none" playsinline width="1280" height="720" poster="/assets/case-studies/family-first-canine/scott-blair-testimonial.jpg" src="/assets/case-studies/family-first-canine/scott-blair-testimonial.mp4"></video>
-      <p class="result-by">Scott Blair, Family First Canine, Edinburgh</p>
-    </div>
-    <div>
-      <p class="eyebrow">Client result</p>
-      <h2 id="result-title">From nothing to second on ChatGPT in 6 months, against trainers with 5 to 10+ years in business</h2>
-      <ul class="result-stats">
-        <li><b>2nd</b>on ChatGPT for "best dog trainers in Edinburgh"</li>
-        <li><b>12 to 34</b>Google reviews since August</li>
-        <li><b>8th</b>for "dog training Edinburgh" on Google Maps, from outside the top 20</li>
-      </ul>
-      <a class="result-link" href="/case-studies/family-first-canine/">Read the case study</a>
-    </div>
   </div>
 </section>
 </div></div>
