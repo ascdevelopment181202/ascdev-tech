@@ -635,87 +635,33 @@ body {
 /* ==========================================================================
    2 — ABOUT
    ========================================================================== */
-.about { position: relative; min-height: 100lvh; width: 100%; overflow: hidden; color: var(--black); }
-@media (min-width: 640px) { .about { height: 100lvh; } }
-.about-band {
-  display: flex; width: 100%; flex-direction: column; align-items: center;
-  gap: 2rem; padding: 6rem 1rem 2.5rem;
-}
-@media (min-width: 768px) {
-  .about-band {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start;
-    column-gap: 1.5rem; row-gap: 1.5rem; padding: 5rem 1.5rem 2.5rem;
-  }
-}
-@media (min-width: 1024px) {
-  .about-band {
-    position: absolute; left: 0; right: 0; top: 50%; bottom: auto; display: block;
-    height: 100%; gap: 0; padding: 0; translate: 0 -50%;
-  }
-}
-@media (min-width: 1440px) { .about-band { height: 50rem; } }
-.about-head {
-  pointer-events: none; z-index: 10; display: flex; width: 100%; max-width: 20rem;
-  flex-direction: column; align-items: center; gap: 1.125rem;
-}
-@media (min-width: 768px)  { .about-head { max-width: 32rem; grid-column: span 2 / span 2; justify-self: center; } }
-@media (min-width: 1024px) {
-  .about-head { max-width: none; position: absolute; left: 50%; top: 5.25rem; width: 28rem; gap: 1.75rem; translate: -50% 0; }
-}
-@media (min-width: 1440px) { .about-head { gap: 1.125rem; top: 6.1875rem; } }
+.about { position: relative; width: 100%; padding-block: 6rem 6.5rem; color: var(--black); }
+@media (min-width: 1024px) { .about { padding-block: 8rem 8.5rem; } }
+.about-head, .what { padding-inline: 1rem; }
+@media (min-width: 768px)  { .about-head, .what { padding-inline: 1.5rem; } }
+@media (min-width: 1440px) { .about-head, .what { padding-inline: 2rem; } }
 .eyebrow { text-align: center; font-size: 0.75rem; text-transform: uppercase; line-height: var(--leading-body); }
 @media (min-width: 768px)  { .eyebrow { font-size: 0.875rem; } }
 @media (min-width: 1024px) { .eyebrow { font-size: 0.75rem; } }
-.about-head h2 {
-  width: 100%; justify-content: center; text-align: center; font-size: 2rem;
-  text-transform: capitalize; line-height: var(--leading-display-tight);
-}
+.about-head { margin-bottom: 3rem; }
+@media (min-width: 1024px) { .about-head { margin-bottom: 5rem; } }
+.about-head .eyebrow { text-align: left; margin-bottom: 1rem; }
+.about-title-wrap { max-width: 44rem; }
+.about-head h2 { width: 100%; font-size: 2.5rem; font-weight: 400; text-transform: capitalize; line-height: var(--leading-display-tight); }
 @media (min-width: 768px)  { .about-head h2 { font-size: 2.75rem; } }
 @media (min-width: 1440px) { .about-head h2 { font-size: var(--section-title); } }
-
-.about-show { position: relative; z-index: 10; width: 100%; }
-@media (min-width: 768px) { .about-show { display: contents; } }
-.about-frame { position: relative; z-index: 10; display: block; aspect-ratio: 358 / 458; width: 100%; overflow: hidden; }
-@media (min-width: 768px) { .about-frame { grid-column: span 2 / span 2; aspect-ratio: 720 / 628; } }
-@media (min-width: 1024px) {
-  .about-frame {
-    margin-top: 0; position: absolute; left: 50%; top: calc(50% + 3.3125rem);
-    aspect-ratio: auto; height: 24.625rem; width: 20rem; translate: -50% -50%;
-  }
-}
-@media (min-width: 1440px) { .about-frame { top: calc(50% + 4.4375rem); height: 25.5rem; width: 20.8125rem; } }
-.center-abs { pointer-events: none; position: absolute; left: 50%; top: 50%; translate: -50% -50%; }
-.btn-black {
-  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
-  background: var(--black); padding: 1rem 1.5rem; font-size: 0.875rem;
-  text-transform: uppercase; line-height: 1; color: var(--white);
-}
-.about-topics {
-  position: absolute; bottom: 1.5rem; left: 1rem; z-index: 10; display: flex;
-  flex-direction: column; gap: 0.25rem; font-size: 1rem; line-height: var(--leading-body); color: var(--white);
-}
-@media (min-width: 768px) {
-  .about-topics { position: static; grid-column-start: 1; margin-top: 1.5rem; align-self: end; font-size: 1.125rem; color: var(--black); }
-}
-@media (min-width: 1024px) { .about-topics { position: absolute; bottom: 1.5rem; left: 1.5rem; margin-top: 0; } }
-@media (min-width: 1440px) { .about-topics { bottom: 2rem; left: 2rem; } }
-.about-mission { z-index: 10; width: 100%; }
-@media (min-width: 768px)  { .about-mission { grid-column-start: 2; margin-top: 1.5rem; align-self: end; } }
-@media (min-width: 1024px) { .about-mission { position: absolute; bottom: 1.5rem; left: 40.6875rem; margin-top: 0; width: 19.5rem; } }
-@media (min-width: 1440px) { .about-mission { bottom: 2rem; left: calc(50% + 5.9375rem); width: 23.625rem; } }
-.about-mission p { width: 100%; justify-content: center; text-align: center; font-size: 1rem; line-height: var(--leading-body); }
-@media (min-width: 768px)  { .about-mission p { justify-content: flex-start; text-align: left; font-size: 1.25rem; } }
-@media (min-width: 1024px) {
-  .about-mission p { font-size: 1.125rem; }
-  /* The first line is indented 83px to clear the photo: words are flex items,
-     where text-indent does nothing, so the indent is a leading spacer whose
-     width drops the word gap. */
-  .about-mission p::before { content: ""; display: block; height: 1px; width: calc(4.3125rem - 0.266em); }
-}
-@media (min-width: 1440px) {
-  .about-mission p { font-size: 1.5rem; }
-  .about-mission p::before { width: calc(5.1875rem - 0.266em); }
-}
+.what-group { display: grid; gap: 1.5rem; padding-block: 2rem; border-top: 1px dashed var(--border-on-muted); }
+.what-group:last-child { padding-bottom: 0; }
+@media (min-width: 1024px) { .what-group { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem; padding-block: 3rem; } }
+.what-lead h3 { font-size: 1.75rem; font-weight: 400; line-height: 1.15; margin-bottom: 0.75rem; }
+@media (min-width: 1440px) { .what-lead h3 { font-size: 2.25rem; } }
+.what-lead p { max-width: 24rem; font-size: 1.125rem; line-height: var(--leading-body); }
+.what-list { margin: 0; display: grid; gap: 1.75rem 2rem; }
+@media (min-width: 640px) { .what-list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.5rem; } }
+.what-list dt { font-size: 1.25rem; font-weight: 500; line-height: var(--leading-body); margin-bottom: 0.375rem; }
+.what-list dt a { color: inherit; text-decoration: underline; text-decoration-style: dashed; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+.what-list dt a:hover { text-decoration-style: solid; }
+.what-list dd { margin: 0; max-width: 26rem; font-size: 1rem; line-height: var(--leading-body); color: var(--on-muted-meta); }
 
 /* ==========================================================================
    3 — PROJECTS
@@ -1055,9 +1001,6 @@ select.field { appearance: none; -webkit-appearance: none; }
 .sector-types { grid-column: 2; font-size: 1rem; line-height: var(--leading-body); color: var(--on-muted-meta); }
 @media (min-width: 1024px) { .sector-types { grid-column: auto; font-size: 1.125rem; } }
 
-/* About: fixed to one screen, its pinned parts collide on short laptops. */
-@media (min-width: 640px) and (max-width: 1023px) { .about { height: auto; } }
-@media (min-width: 1024px) { .about { height: max(100lvh, 52rem); } }
 
 /* Sectors: the extra line under the list */
 .sectors-note { padding-inline: 1rem; margin-top: 2rem; max-width: 46rem; font-size: 1rem; line-height: var(--leading-body); color: var(--on-muted-meta); }
@@ -1324,52 +1267,32 @@ select.field { appearance: none; -webkit-appearance: none; }
 </div></div>
 
 <!-- ======================================================================
-     2 — ABOUT. Ten photo states, one layout — only the centre photo changes.
+     2 — WHAT WE DO. Text only: lead generation, then backend systems.
      ====================================================================== -->
 <div data-flow><div>
 <section class="about" id="about" aria-labelledby="about-title" data-ground="light" data-header-theme="light">
-  <div class="about-band">
-    <div class="about-head">
-      <p class="eyebrow" id="about-eyebrow">ASC Development</p>
-      <h2 id="about-title">Built to bring leads in and handle them</h2>
+  <div class="about-head">
+    <p class="eyebrow" id="about-eyebrow">What we do</p>
+    <div class="about-title-wrap"><h2 id="about-title">Built to bring leads in and handle them</h2></div>
+  </div>
+  <div class="what">
+    <div class="what-group">
+      <div class="what-lead" data-what><h3>Lead generation</h3><p>We get you in front of people who are already looking, and turn them into enquiries.</p></div>
+      <dl class="what-list">
+        <div data-what><dt><a href="/websites-for-tradespeople/">Websites</a></dt><dd>A fast site that works well on a phone and makes it easy to call you or ask for a quote.</dd></div>
+        <div data-what><dt><a href="/local-seo-for-trades/">Google and Maps</a></dt><dd>We run your local SEO and Google Business Profile, so you show up when people search nearby.</dd></div>
+        <div data-what><dt><a href="/ai-search-visibility-for-trades/">AI search</a></dt><dd>We set your business up so assistants like ChatGPT can understand it and recommend it.</dd></div>
+        <div data-what><dt>Google reviews</dt><dd>Your customers are asked for a review automatically, so new reviews keep coming in.</dd></div>
+      </dl>
     </div>
-
-    <!-- On a phone the topics sit inside the photo; from md the wrapper
-         dissolves and each takes its own place in the block. -->
-    <div class="about-show">
-      <a class="about-frame" href="#process" id="about-frame">
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-1.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-2.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-3.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-4.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-1.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-2.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-3.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-4.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-1.webp" /></div>
-        <div class="abs-fill" data-about-slide><img class="fill-img" loading="lazy" alt="" src="assets/hero/project-2.webp" /></div>
-
-        <span class="center-abs">
-          <span class="btn-black" id="about-btn">
-            <span class="swap" aria-hidden="true" data-swap><span><span class="arrow-glyph mask light"></span></span><span><span class="arrow-glyph mask light"></span></span></span>
-            <span class="roll" data-roll><span>How it works</span><span aria-hidden="true">How it works</span></span>
-          </span>
-        </span>
-      </a>
-
-      <ul class="about-topics" id="about-topics">
-        <li>Lead generation</li>
-        <li>Websites</li>
-        <li>SEO and AI visibility</li>
-        <li>CRM and follow-up</li>
-        <li>Custom software</li>
-      </ul>
-    </div>
-
-    <!-- The engine sets position: relative on its own container, so the
-         placement lives on this wrapper. -->
-    <div class="about-mission">
-      <p id="about-mission">We bring home service businesses more of the right enquiries, and build the systems behind them so each one is captured and followed up.</p>
+    <div class="what-group">
+      <div class="what-lead" data-what><h3>Backend systems</h3><p>We set up what happens next, so every enquiry is answered, tracked and followed up.</p></div>
+      <dl class="what-list">
+        <div data-what><dt><a href="/missed-call-text-back-for-trades/">Missed-call text back</a></dt><dd>When you can&rsquo;t pick up, the caller gets a text straight away.</dd></div>
+        <div data-what><dt><a href="/crm-for-tradespeople/">CRM and pipeline</a></dt><dd>Every enquiry, quote and job in one place, so you know where each one stands.</dd></div>
+        <div data-what><dt>Follow-up</dt><dd>Quote follow-ups, booking confirmations and reminders go out without you chasing.</dd></div>
+        <div data-what><dt>Custom software</dt><dd>Tools built around the way your business already runs.</dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -2359,32 +2282,10 @@ const REVEAL = { tension: 210, friction: 28 }
 inview(document.getElementById("about-eyebrow"), { mode: "once", delayIn: ENTRY_DELAY, from: { opacity: 0, y: 12 }, to: { opacity: 1, y: 0 }, config: REVEAL })
 textEngine(document.getElementById("about-title"), { ...HEAD, mode: "once", delayIn: ENTRY_DELAY + 120 })
 textEngine(document.getElementById("seen-title"), { ...HEAD, mode: "once", delayIn: ENTRY_DELAY + 120 })
-textEngine(document.getElementById("about-mission"), { ...COPY, gap: "word", mode: "always", delayIn: ENTRY_DELAY + 280 })
-
-const START_DELAY = 450, STEP_INTERVAL = 520, TOPIC_DIM = 0.55
-const aboutFrame = document.getElementById("about-frame")
-const aboutSlides = [...document.querySelectorAll("[data-about-slide]")].map((d, i) => new Anim(d, { opacity: i === 0 ? 1 : 0 }, { tension: 420, friction: 38 }))
-const topics = [...document.querySelectorAll("#about-topics li")].map((li, i) => new Anim(li, { opacity: i === 0 ? 1 : TOPIC_DIM }, { tension: 260, friction: 30 }))
-let aboutIndex = 0, aboutStart = 0, aboutTimer = 0
-/* The loop runs only while the frame is in view, and never with reduced motion. */
-observe(aboutFrame, (inside) => {
-  clearTimeout(aboutStart); clearInterval(aboutTimer)
-  if (!inside || REDUCED) return
-  aboutStart = setTimeout(() => {
-    aboutTimer = setInterval(() => {
-      aboutIndex = (aboutIndex + 1) % aboutSlides.length
-      aboutSlides.forEach((a, i) => a.start({ opacity: i === aboutIndex ? 1 : 0 }))
-      const active = Math.floor((aboutIndex * topics.length) / aboutSlides.length)
-      topics.forEach((a, i) => a.start({ opacity: i === active ? 1 : TOPIC_DIM }))
-    }, STEP_INTERVAL)
-  }, START_DELAY)
+document.querySelectorAll("[data-what]").forEach((el, i) => {
+  inview(el, { mode: "once", delayIn: ENTRY_DELAY + (i % 5) * 60, from: { opacity: 0, y: 16 }, to: { opacity: 1, y: 0 }, config: REVEAL })
 })
-/* At 1440 and wider the button is a hover reveal; below it is simply drawn. */
 const BUTTON = { tension: 420, friction: 30 }
-const aboutBtnFrom = () => (viewportWidth < 1440 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.94 })
-hover(aboutFrame, document.getElementById("about-btn"), aboutBtnFrom, { opacity: 1, scale: 1 }, BUTTON)
-aboutFrame.querySelectorAll("[data-roll]").forEach((r) => rollLabel(r, aboutFrame))
-aboutFrame.querySelectorAll("[data-swap]").forEach((s) => swapArrow(s, aboutFrame))
 
 /* ==========================================================================
    3 — PROJECTS
