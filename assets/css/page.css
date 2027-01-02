@@ -120,3 +120,35 @@ img { max-width: 100%; display: block; }
 .p-fig { margin: 1.5rem 0 1.25rem; max-width: 34rem; }
 .p-fig svg { display: block; width: 100%; height: auto; }
 .p-fig figcaption { margin-top: 0.75rem; font-size: 0.875rem; color: var(--meta); }
+
+/* ---------- case studies: one format for every client ----------
+   Order on the page: hero with result headline, .cs-stats, .cs-video, then the
+   story in .p-body (start, work, proof, numbers, what the client says). */
+.p-hero h1.cs-h1 { max-width: 21ch; font-size: clamp(2.375rem, 5.6vw, 4.5rem); line-height: 1; }
+.cs-stats { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px dashed var(--rule-inv); }
+.cs-stats li { padding: 1.25rem 1rem 1.25rem 0; border-bottom: 1px dashed var(--rule-inv); }
+.cs-stats b { display: block; font-weight: 400; font-size: clamp(2rem, 4.4vw, 3.25rem); line-height: 1; letter-spacing: -0.03em; }
+.cs-stats span { display: block; margin-top: 0.625rem; max-width: 15rem; font-size: 0.9375rem; line-height: 1.35; color: var(--meta-inv); }
+@media (min-width: 900px) { .cs-stats { grid-template-columns: repeat(4, 1fr); } .cs-stats li { padding-right: 1.5rem; } }
+.cs-video { background: var(--black); padding: 0 1rem 4rem; }
+@media (min-width: 768px) { .cs-video { padding: 0 2rem 6rem; } }
+.cs-video figure { max-width: var(--wide); margin: 0 auto; }
+.cs-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #111; border: 1px dashed var(--rule-inv); }
+.cs-video figcaption { margin-top: 0.875rem; font-size: 0.875rem; color: var(--meta-inv); }
+.cs-shot { margin: 1.5rem 0; }
+@media (min-width: 900px) { .cs-shot { margin-inline: -6rem; } }
+.cs-shot img { width: 100%; height: auto; border: 1px dashed var(--rule); background: #fff; }
+.cs-shot figcaption { margin-top: 0.75rem; font-size: 0.875rem; color: var(--meta); }
+.cs-quote { margin: 1.5rem 0; padding: 0; }
+.cs-quote p { font-size: clamp(1.375rem, 2.6vw, 1.75rem); line-height: 1.25; letter-spacing: -0.015em; }
+.cs-quote footer { font-size: 0.9375rem; color: var(--meta); }
+@media (max-width: 599px) { .cs-table table { min-width: 0; font-size: 0.875rem; } .cs-table th, .cs-table td { padding-right: 0.625rem; } }
+.cs-list { max-width: var(--wide); margin-inline: auto; padding: 3rem 1rem 5rem; }
+@media (min-width: 768px) { .cs-list { padding: 4.5rem 2rem 6rem; } }
+.cs-card { display: grid; gap: 1.5rem; padding-block: 2rem; border-block: 1px dashed var(--rule); text-decoration: none; }
+@media (min-width: 900px) { .cs-card { grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; } }
+.cs-card img { width: 100%; height: auto; }
+.cs-card small { font-size: 0.75rem; text-transform: uppercase; color: var(--meta); }
+.cs-card h2 { margin: 0.75rem 0 1rem; font-size: clamp(1.75rem, 3.4vw, 2.5rem); font-weight: 400; line-height: 1.05; letter-spacing: -0.025em; }
+.cs-card p { margin: 0 0 1.25rem; }
+.cs-card u { text-underline-offset: 0.2em; text-decoration-thickness: 1px; font-weight: 500; }
